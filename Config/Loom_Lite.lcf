@@ -18,29 +18,29 @@
 # 配置更新时间 2026/11/30 1:26
 
 [General]
-ip-mode=dual
-ipv6-vif=auto
-disable-stun=true
-udp-fallback-mode=REJECT
-sni-sniffing=true
-disconnect-on-policy-change=true
-domain-reject-mode=DNS
-dns-reject-mode=LoopbackIP
-skip-proxy=192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,localhost,*.local,e.crashlynatics.com
-real-ip=*.apple.com,*apple.com
-bypass-tun=10.0.0.0/8,100.64.0.0/10,127.0.0.0/8,169.254.0.0/16,172.16.0.0/12,192.0.0.0/24,192.0.2.0/24,192.88.99.0/24,192.168.0.0/16,198.51.100.0/24,203.0.113.0/24,224.0.0.0/4,255.255.255.255/32
-dns-server=223.5.5.5,119.29.29.29
-doh-server=https://dns.alidns.com/dns-query,https://doh.pub/dns-query
-hijack-dns=8.8.8.8:53,8.8.4.4:53
-allow-wifi-access=false
-wifi-access-http-port=1234
-wifi-access-socks5-port=1235
-mitm-on-wifi-access=false
+ip-mode = dual
+ipv6-vif = auto
+disable-stun = true
+udp-fallback-mode = REJECT
+sni-sniffing = true
+disconnect-on-policy-change = true
+domain-reject-mode = DNS
+dns-reject-mode = LoopbackIP
+skip-proxy = 192.168.0.0/16, 10.0.0.0/8, 172.16.0.0/12, localhost, *.local, e.crashlynatics.com
+real-ip = *.apple.com, *apple.com
+bypass-tun = 10.0.0.0/8, 100.64.0.0/10, 127.0.0.0/8, 169.254.0.0/16, 172.16.0.0/12, 192.0.0.0/24, 192.0.2.0/24, 192.88.99.0/24, 192.168.0.0/16, 198.51.100.0/24, 203.0.113.0/24, 224.0.0.0/4, 255.255.255.255/32
+dns-server = 223.5.5.5, 119.29.29.29
+doh-server = https://dns.alidns.com/dns-query, https://doh.pub/dns-query
+hijack-dns = 8.8.8.8:53, 8.8.4.4:53
+allow-wifi-access = false
+wifi-access-http-port = 7222
+wifi-access-socks5-port = 7221
+mitm-on-wifi-access = false
 internet-test-url = http://connectivitycheck.platform.hicloud.com/generate_204
 proxy-test-url = http://www.gstatic.com/generate_204 
-test-timeout=3
-interface-mode=auto
-resource-parser=https://raw.githubusercontent.com/sub-store-org/Sub-Store/release/sub-store-parser.loon.min.js
+test-timeout = 2
+interface-mode = auto
+resource-parser = https://raw.githubusercontent.com/sub-store-org/Sub-Store/release/sub-store-parser.loon.min.js
 
 [Proxy]
 
