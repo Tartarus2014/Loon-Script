@@ -1,0 +1,18 @@
+#!name=NodeSeek 签到
+#!desc=NodeSeek Cookie 捕获 + 每日自动签到
+#!author=Nullwhy / Loon转换
+#!icon=https://raw.githubusercontent.com/Nullwhy/Egern/main/Icon/Nullwhy.png
+#!loon_version = 3.5.1(983)
+#!system = iOS,iPadOS
+
+[Argument]
+CRON = input,"0 10 * * *",type=string,tag=签到时间
+FIXED_LEGS = select,"false","true",type=string,tag=鸡腿
+ENABLE_CAPTURE = switch,false,type=boolean,tag=Cookie捕获
+
+[Script]
+response if ${url} ~= /^https:\/\/www\.nodeseek\.com\/api\/account\/getInfo\//i then script("https://raw.githubusercontent.com/kefengyoyo/own/refs/heads/main/Loon/NodeSeek.js", {${ENABLE_CAPTURE}}) with tag="NodeSeek Cookie", timeout=30
+cron ${CRON} then script("https://raw.githubusercontent.com/kefengyoyo/own/refs/heads/main/Loon/NodeSeek.js", {${FIXED_LEGS}}) with tag="NodeSeek 签到", timeout=60
+
+[Mitm]
+hostname = www.nodeseek.com
