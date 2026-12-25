@@ -80,11 +80,11 @@ FINAL,FINAL
 [Remote Rule]
 https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/LocalAreaNetwork.list, policy = DIRECT, tag = 局域网, enabled = true
 https://raw.githubusercontent.com/Tartarus2014/Loon-Script/master/Rule/Apple/TestFlight.lsr, policy = PROXY, tag = TestFlight, enabled = true
-https://kelee.one/Tool/Loon/Lsr/AI.lsr, policy = AI, tag = AI, enabled = true
+https://hub.kelee.one/rules/loon/AI.lsr, policy = AI, tag = AI, enabled = true
 https://rule.kelee.one/Loon/Apple.lsr, policy = Apple, tag = Apple, enabled = true
 https://rule.kelee.one/Loon/GitHub.lsr, policy = GitHub, tag = Github, enabled = true
 https://rule.kelee.one/Loon/DouYin.lsr, policy = DIRECT, tag = DouYin, enabled = true
-https://kelee.one/Tool/Loon/Lsr/TikTok.lsr, policy = TikTok, tag = TikTok, enabled = true
+https://hub.kelee.one/rules/loon/TikTok.lsr, policy = TikTok, tag = TikTok, enabled = true
 https://rule.kelee.one/Loon/YouTube.lsr, policy = YouTube, tag = YouTube, enabled = true
 https://rule.kelee.one/Loon/Netflix.lsr, policy = Netflix, tag = Netflix, enabled = true
 https://rule.kelee.one/Loon/Bahamut.lsr, policy = Bahamut, tag = Bahamut, enabled = trueue
